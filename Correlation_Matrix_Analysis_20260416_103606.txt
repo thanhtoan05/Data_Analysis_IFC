@@ -1,0 +1,147 @@
+==========================================================================================
+CORRELATION MATRIX ANALYSIS - PANEL DATA
+==========================================================================================
+
+Dataset: GFCI Data Analysis (Panel Data)
+Analysis Date: 2026-04-16 10:36:06
+Number of Variables: 6
+Number of Observations: 948
+Entities (centres): 122
+Time periods (years): 5
+
+==========================================================================================
+1. STATISTICAL SUMMARY OF CORRELATIONS
+==========================================================================================
+
+Mean |correlation|:          0.493991
+Median |correlation|:        0.541967
+Std Dev |correlation|:       0.265763
+Min |correlation|:           0.037027
+Max |correlation|:           0.888541
+Total Correlation Pairs:     15
+
+Distribution of Correlations (by |r| range):
+
+  [0.0, 0.3):     3 pairs ( 20.00%) ████
+  [0.3, 0.5):     3 pairs ( 20.00%) ████
+  [0.5, 0.7):     5 pairs ( 33.33%) ██████
+  [0.7, 0.9):     4 pairs ( 26.67%) █████
+  [0.9, 1.0):     0 pairs (  0.00%) 
+
+==========================================================================================
+2. HIGH CORRELATIONS PAIRS
+==========================================================================================
+
+─ Pairs with |r| > 0.9:
+
+  ✓ No pairs found with |r| > 0.9
+
+─ Pairs with 0.8 < |r| ≤ 0.9:
+
+  Found 2 pairs:
+
+  1. pillar_Human Capital                ↔ pillar_Infrastructure              
+     Correlation:  0.8885
+
+  2. pillar_Business Environment         ↔ pillar_Human Capital               
+     Correlation:  0.8126
+
+─ Pairs with 0.7 < |r| ≤ 0.8:
+
+  Found 2 pairs:
+
+  1. pillar_Business Environment         ↔ pillar_Infrastructure              
+     Correlation:  0.7682
+
+  2. pillar_Infrastructure               ↔ pillar_Fintech                     
+     Correlation:  0.7521
+
+==========================================================================================
+3. CORRELATION SUMMARY BY VARIABLE
+==========================================================================================
+
+Variables ranked by Average Absolute Correlation:
+
+Rank   Variable                                 Mean|r|      Max|r|       Min|r|       >0.7   >0.8   >0.9
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+1      pillar_Infrastructure                    0.654444     0.888541     0.321451     3      1      0
+2      pillar_Human Capital                     0.608228     0.888541     0.104965     2      2      0
+3      pillar_Business Environment              0.547096     0.812579     0.037027     2      1      0
+4      pillar_Fintech                           0.535788     0.752060     0.319139     1      0      0
+5      pillar_Reputation                        0.423461     0.607369     0.056740     0      0      0
+6      pillar_Financial Sector Development      0.194932     0.454478     0.037027     0      0      0
+
+==========================================================================================
+4. MULTICOLLINEARITY ASSESSMENT
+==========================================================================================
+
+Percentage of Pairs with |r| > 0.9:  0.00%
+Percentage of Pairs with |r| > 0.8:  13.33%
+Percentage of Pairs with |r| > 0.7:  26.67%
+
+Assessment: ✓ ACCEPTABLE MULTICOLLINEARITY
+Risk Level: LOW
+
+Implications:
+  • Variables are reasonably independent
+  • Standard OLS inference is valid
+  • No immediate remedial action needed
+  • Model structure is sound
+
+==========================================================================================
+5. RECOMMENDATIONS
+==========================================================================================
+
+Recommended Actions:
+
+1. Use HAC Standard Errors (already applied):
+   ✓ Accounts for heteroscedasticity and autocorrelation
+   ✓ Provides valid confidence intervals
+   ✓ Suitable for panel data with temporal patterns
+   ✓ Kernel method: Newey-West with bandwidth=4
+
+3. For Individual Variable Inference:
+   • Focus on top 10-15 most significant variables
+   • Avoid over-interpreting weakly significant variables
+   • Consider standardized coefficients for comparison
+
+==========================================================================================
+6. FULL CORRELATION MATRIX (ALL VARIABLES)
+==========================================================================================
+
+                                     pillar_Business Environment          pillar_Human Capital                 pillar_Infrastructure                pillar_Financial Sector Development  pillar_Reputation                    pillar_Fintech                       
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+pillar_Business Environment                                        1.0000                               0.8126                               0.7682                               0.0370                               0.6074                               0.5103 
+pillar_Human Capital                                               0.8126                               1.0000                               0.8885                               0.1050                               0.5921                               0.6430 
+pillar_Infrastructure                                              0.7682                               0.8885                               1.0000                               0.3215                               0.5420                               0.7521 
+pillar_Financial Sector Development                                0.0370                               0.1050                               0.3215                               1.0000                               0.0567                               0.4545 
+pillar_Reputation                                                  0.6074                               0.5921                               0.5420                               0.0567                               1.0000                               0.3191 
+pillar_Fintech                                                     0.5103                               0.6430                               0.7521                               0.4545                               0.3191                               1.0000 
+
+
+──────────────────────────────────────────────────────────────────────────────────────────
+Full Correlation Matrix (Pandas Format):
+──────────────────────────────────────────────────────────────────────────────────────────
+
+                                     pillar_Business Environment  pillar_Human Capital  pillar_Infrastructure  pillar_Financial Sector Development  pillar_Reputation  pillar_Fintech
+pillar_Business Environment                               1.0000                0.8126                 0.7682                               0.0370             0.6074          0.5103
+pillar_Human Capital                                      0.8126                1.0000                 0.8885                               0.1050             0.5921          0.6430
+pillar_Infrastructure                                     0.7682                0.8885                 1.0000                               0.3215             0.5420          0.7521
+pillar_Financial Sector Development                       0.0370                0.1050                 0.3215                               1.0000             0.0567          0.4545
+pillar_Reputation                                         0.6074                0.5921                 0.5420                               0.0567             1.0000          0.3191
+pillar_Fintech                                            0.5103                0.6430                 0.7521                               0.4545             0.3191          1.0000
+
+==========================================================================================
+7. LIST OF VARIABLES
+==========================================================================================
+
+ 1. pillar_Business Environment
+ 2. pillar_Human Capital
+ 3. pillar_Infrastructure
+ 4. pillar_Financial Sector Development
+ 5. pillar_Reputation
+ 6. pillar_Fintech
+
+==========================================================================================
+END OF REPORT
+==========================================================================================

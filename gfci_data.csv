@@ -1,0 +1,949 @@
+centre,month,year,gfci_score
+Abu Dhabi,September,2021,672
+Abu Dhabi,March,2022,672
+Abu Dhabi,September,2022,697
+Abu Dhabi,March,2023,689
+Abu Dhabi,September,2023,702
+Abu Dhabi,March,2024,707
+Abu Dhabi,September,2024,704
+Abu Dhabi,March,2025,714
+Almaty,September,2021,559
+Almaty,March,2022,574
+Almaty,September,2022,598
+Almaty,March,2023,595
+Almaty,September,2023,604
+Almaty,March,2024,634
+Almaty,September,2024,653
+Almaty,March,2025,657
+Amsterdam,September,2021,698
+Amsterdam,March,2022,687
+Amsterdam,September,2022,710
+Amsterdam,March,2023,708
+Amsterdam,September,2023,721
+Amsterdam,March,2024,720
+Amsterdam,September,2024,712
+Amsterdam,March,2025,734
+Astana,March,2023,626
+Astana,September,2023,674
+Astana,March,2024,678
+Astana,September,2024,677
+Astana,March,2025,688
+Athens,September,2021,554
+Athens,March,2022,569
+Athens,September,2022,591
+Athens,March,2023,607
+Athens,September,2023,621
+Athens,March,2024,627
+Athens,September,2024,615
+Athens,March,2025,638
+Atlanta,March,2022,612
+Atlanta,September,2022,683
+Bahamas,September,2021,540
+Bahamas,March,2022,551
+Bahamas,September,2022,570
+Bahamas,March,2023,564
+Bahamas,September,2023,611
+Bahamas,March,2024,617
+Bahamas,September,2024,635
+Bahamas,March,2025,636
+Bahrain,September,2021,578
+Bahrain,March,2022,563
+Bahrain,September,2022,606
+Bahrain,March,2023,609
+Bahrain,September,2023,660
+Bahrain,March,2024,668
+Bahrain,September,2024,659
+Bahrain,March,2025,677
+Baku,September,2021,531
+Baku,March,2022,519
+Baku,September,2022,556
+Baku,March,2023,558
+Baku,September,2023,586
+Baku,March,2024,595
+Baku,September,2024,589
+Baku,March,2025,602
+Bangkok,September,2021,621
+Bangkok,March,2022,617
+Bangkok,September,2022,608
+Bangkok,March,2023,621
+Bangkok,September,2023,635
+Bangkok,March,2024,648
+Bangkok,September,2024,644
+Bangkok,March,2025,656
+Barbados,September,2021,552
+Barbados,March,2022,520
+Barbados,September,2022,550
+Barbados,March,2023,541
+Barbados,September,2023,619
+Barbados,March,2024,657
+Barbados,September,2024,650
+Barbados,March,2025,659
+Beijing,September,2021,711
+Beijing,March,2022,710
+Beijing,September,2022,721
+Beijing,March,2023,711
+Beijing,September,2023,727
+Beijing,March,2024,730
+Beijing,September,2024,721
+Beijing,March,2025,732
+Berlin,September,2021,616
+Berlin,March,2022,659
+Berlin,September,2022,703
+Berlin,March,2023,698
+Berlin,September,2023,714
+Berlin,March,2024,712
+Berlin,September,2024,696
+Berlin,March,2025,715
+Bermuda,September,2021,550
+Bermuda,March,2022,550
+Bermuda,September,2022,615
+Bermuda,March,2023,604
+Bermuda,September,2023,605
+Bermuda,March,2024,626
+Bermuda,September,2024,660
+Bermuda,March,2025,665
+Bogota,September,2021,535
+Bogota,March,2022,566
+Bogota,September,2022,588
+Bogota,March,2023,566
+Bogota,September,2023,583
+Bogota,March,2024,599
+Bogota,September,2024,604
+Bogota,March,2025,627
+Boston,September,2021,703
+Boston,March,2022,703
+Boston,September,2022,715
+Boston,March,2023,715
+Boston,September,2023,723
+Boston,March,2024,722
+Boston,September,2024,717
+Boston,March,2025,733
+Bratislava,September,2021,564
+Bratislava,March,2022,558
+Bratislava,September,2022,603
+Bratislava,March,2023,598
+Bratislava,September,2023,601
+Bratislava,March,2024,607
+Bratislava,September,2024,607
+British Virgin Islands,September,2021,555
+British Virgin Islands,March,2022,554
+British Virgin Islands,September,2022,596
+British Virgin Islands,March,2023,584
+British Virgin Islands,September,2023,618
+British Virgin Islands,March,2024,624
+British Virgin Islands,September,2024,617
+British Virgin Islands,March,2025,650
+Brussels,September,2021,666
+Brussels,March,2022,665
+Brussels,September,2022,681
+Brussels,March,2023,675
+Brussels,September,2023,683
+Brussels,March,2024,684
+Brussels,September,2024,678
+Brussels,March,2025,690
+Budapest,September,2021,553
+Budapest,March,2022,556
+Budapest,September,2022,590
+Budapest,March,2023,590
+Budapest,September,2023,606
+Budapest,March,2024,614
+Budapest,September,2024,609
+Budapest,March,2025,629
+Buenos Aires,September,2021,545
+Buenos Aires,March,2022,523
+Buenos Aires,September,2022,564
+Buenos Aires,March,2023,557
+Buenos Aires,September,2023,563
+Buenos Aires,March,2024,572
+Buenos Aires,September,2024,586
+Buenos Aires,March,2025,590
+Busan,September,2021,675
+Busan,March,2022,673
+Busan,September,2022,700
+Busan,March,2023,687
+Busan,September,2023,704
+Busan,March,2024,717
+Busan,September,2024,714
+Busan,March,2025,728
+Calgary,September,2021,637
+Calgary,March,2022,646
+Calgary,September,2022,686
+Calgary,March,2023,678
+Calgary,September,2023,696
+Calgary,March,2024,710
+Calgary,September,2024,701
+Calgary,March,2025,708
+Cape Town,September,2021,614
+Cape Town,March,2022,629
+Cape Town,September,2022,623
+Cape Town,March,2023,619
+Cape Town,September,2023,628
+Cape Town,March,2024,661
+Cape Town,September,2024,655
+Cape Town,March,2025,668
+Casablanca,September,2021,628
+Casablanca,March,2022,632
+Casablanca,September,2022,674
+Casablanca,March,2023,642
+Casablanca,September,2023,682
+Casablanca,March,2024,688
+Casablanca,September,2024,682
+Casablanca,March,2025,696
+Cayman Islands,September,2021,563
+Cayman Islands,March,2022,572
+Cayman Islands,September,2022,620
+Cayman Islands,March,2023,618
+Cayman Islands,September,2023,662
+Cayman Islands,March,2024,665
+Cayman Islands,September,2024,658
+Cayman Islands,March,2025,666
+Chengdu,September,2021,670
+Chengdu,March,2022,664
+Chengdu,September,2022,695
+Chengdu,March,2023,680
+Chengdu,September,2023,693
+Chengdu,March,2024,701
+Chengdu,September,2024,700
+Chengdu,March,2025,713
+Chicago,September,2021,704
+Chicago,March,2022,704
+Chicago,September,2022,717
+Chicago,March,2023,716
+Chicago,September,2023,731
+Chicago,March,2024,736
+Chicago,September,2024,740
+Chicago,March,2025,746
+Copenhagen,September,2021,674
+Copenhagen,March,2022,666
+Copenhagen,September,2022,699
+Copenhagen,March,2023,700
+Copenhagen,September,2023,706
+Copenhagen,March,2024,705
+Copenhagen,September,2024,699
+Copenhagen,March,2025,705
+Cyprus,September,2021,566
+Cyprus,March,2022,571
+Cyprus,September,2022,611
+Cyprus,March,2023,614
+Cyprus,September,2023,625
+Cyprus,March,2024,638
+Cyprus,September,2024,647
+Cyprus,March,2025,662
+Dalian,September,2021,470
+Dalian,March,2022,552
+Dalian,September,2022,607
+Dalian,March,2023,620
+Dalian,September,2023,670
+Dalian,March,2024,685
+Dalian,September,2024,674
+Dalian,March,2025,678
+Doha,September,2021,600
+Doha,March,2022,606
+Doha,September,2022,671
+Doha,March,2023,628
+Doha,September,2023,656
+Doha,March,2024,656
+Doha,September,2024,675
+Doha,March,2025,679
+Dubai,September,2021,694
+Dubai,March,2022,691
+Dubai,September,2022,712
+Dubai,March,2023,702
+Dubai,September,2023,719
+Dubai,March,2024,724
+Dubai,September,2024,723
+Dubai,March,2025,740
+Dublin,September,2021,665
+Dublin,March,2022,655
+Dublin,September,2022,679
+Dublin,March,2023,676
+Dublin,September,2023,712
+Dublin,March,2024,719
+Dublin,September,2024,725
+Dublin,March,2025,738
+Edinburgh,September,2021,689
+Edinburgh,March,2022,684
+Edinburgh,September,2022,702
+Edinburgh,March,2023,697
+Edinburgh,September,2023,703
+Edinburgh,March,2024,711
+Edinburgh,September,2024,710
+Edinburgh,March,2025,723
+Frankfurt,September,2021,701
+Frankfurt,March,2022,694
+Frankfurt,September,2022,711
+Frankfurt,March,2023,707
+Frankfurt,September,2023,726
+Frankfurt,March,2024,732
+Frankfurt,September,2024,730
+Frankfurt,March,2025,741
+Geneva,September,2021,692
+Geneva,March,2022,678
+Geneva,September,2022,709
+Geneva,March,2023,701
+Geneva,September,2023,730
+Geneva,March,2024,738
+Geneva,September,2024,726
+Geneva,March,2025,737
+Gibraltar,September,2021,524
+Gibraltar,March,2022,526
+Gibraltar,September,2022,586
+Gibraltar,March,2023,587
+Gibraltar,September,2023,639
+Gibraltar,March,2024,666
+Gibraltar,September,2024,651
+Gibraltar,March,2025,671
+GIFT City-Gujarat,March,2023,625
+GIFT City-Gujarat,September,2023,672
+GIFT City-Gujarat,March,2024,687
+GIFT City-Gujarat,September,2024,687
+GIFT City-Gujarat,March,2025,706
+Glasgow,September,2021,608
+Glasgow,March,2022,640
+Glasgow,September,2022,685
+Glasgow,March,2023,679
+Glasgow,September,2023,686
+Glasgow,March,2024,702
+Glasgow,September,2024,702
+Glasgow,March,2025,720
+Guangzhou,September,2021,677
+Guangzhou,March,2022,681
+Guangzhou,September,2022,704
+Guangzhou,March,2023,690
+Guangzhou,September,2023,708
+Guangzhou,March,2024,715
+Guangzhou,September,2024,705
+Guangzhou,March,2025,718
+Guernsey,September,2021,560
+Guernsey,March,2022,565
+Guernsey,September,2022,616
+Guernsey,March,2023,633
+Guernsey,September,2023,678
+Guernsey,March,2024,675
+Guernsey,September,2024,690
+Guernsey,March,2025,711
+Hamburg,September,2021,679
+Hamburg,March,2022,660
+Hamburg,September,2022,691
+Hamburg,March,2023,681
+Hamburg,September,2023,688
+Hamburg,March,2024,693
+Hamburg,September,2024,689
+Hamburg,March,2025,707
+Hangzhou,September,2021,489
+Hangzhou,March,2022,553
+Hangzhou,September,2022,602
+Hangzhou,March,2023,611
+Hangzhou,September,2023,658
+Hangzhou,March,2024,673
+Hangzhou,September,2024,667
+Hangzhou,March,2025,689
+Helsinki,September,2021,662
+Helsinki,March,2022,643
+Helsinki,September,2022,684
+Helsinki,March,2023,683
+Helsinki,September,2023,687
+Helsinki,March,2024,682
+Helsinki,September,2024,668
+Helsinki,March,2025,691
+Ho Chi Minh City,March,2022,544
+Ho Chi Minh City,September,2022,578
+Ho Chi Minh City,March,2023,567
+Ho Chi Minh City,September,2023,577
+Ho Chi Minh City,March,2024,623
+Ho Chi Minh City,September,2024,629
+Ho Chi Minh City,March,2025,654
+Hong Kong,September,2021,716
+Hong Kong,March,2022,715
+Hong Kong,September,2022,725
+Hong Kong,March,2023,722
+Hong Kong,September,2023,741
+Hong Kong,March,2024,741
+Hong Kong,September,2024,749
+Hong Kong,March,2025,760
+Isle of Man,September,2021,549
+Isle of Man,March,2022,559
+Isle of Man,September,2022,609
+Isle of Man,March,2023,606
+Isle of Man,September,2023,676
+Isle of Man,March,2024,676
+Isle of Man,September,2024,683
+Isle of Man,March,2025,697
+Istanbul,September,2021,615
+Istanbul,March,2022,611
+Istanbul,September,2022,610
+Istanbul,March,2023,601
+Istanbul,September,2023,603
+Istanbul,March,2024,619
+Istanbul,September,2024,632
+Istanbul,March,2025,640
+Jakarta,September,2021,607
+Jakarta,March,2022,600
+Jakarta,September,2022,592
+Jakarta,March,2023,608
+Jakarta,September,2023,622
+Jakarta,March,2024,630
+Jakarta,September,2024,642
+Jakarta,March,2025,655
+Jersey,September,2021,622
+Jersey,March,2022,604
+Jersey,September,2022,627
+Jersey,March,2023,632
+Jersey,September,2023,684
+Jersey,March,2024,704
+Jersey,September,2024,709
+Jersey,March,2025,727
+Johannesburg,September,2021,609
+Johannesburg,March,2022,627
+Johannesburg,September,2022,622
+Johannesburg,March,2023,623
+Johannesburg,September,2023,642
+Johannesburg,March,2024,662
+Johannesburg,September,2024,664
+Johannesburg,March,2025,664
+Kigali,September,2021,548
+Kigali,March,2022,547
+Kigali,September,2022,587
+Kigali,March,2023,593
+Kigali,September,2023,651
+Kigali,March,2024,677
+Kigali,September,2024,672
+Kigali,March,2025,680
+Kuala Lumpur,September,2021,649
+Kuala Lumpur,March,2022,645
+Kuala Lumpur,September,2022,672
+Kuala Lumpur,March,2023,641
+Kuala Lumpur,September,2023,653
+Kuala Lumpur,March,2024,667
+Kuala Lumpur,September,2024,680
+Kuala Lumpur,March,2025,701
+Kuwait City,September,2021,523
+Kuwait City,March,2022,517
+Kuwait City,September,2022,574
+Kuwait City,March,2023,589
+Kuwait City,September,2023,646
+Kuwait City,March,2024,664
+Kuwait City,September,2024,670
+Kuwait City,March,2025,672
+Lagos,September,2021,536
+Lagos,March,2022,543
+Lagos,September,2022,571
+Lagos,March,2023,577
+Lagos,September,2023,613
+Lagos,March,2024,632
+Lagos,September,2024,638
+Lagos,March,2025,647
+Liechtenstein,September,2021,577
+Liechtenstein,March,2022,562
+Liechtenstein,September,2022,613
+Liechtenstein,March,2023,602
+Liechtenstein,September,2023,664
+Liechtenstein,March,2024,680
+Liechtenstein,September,2024,665
+Liechtenstein,March,2025,683
+Lisbon,September,2021,636
+Lisbon,March,2022,633
+Lisbon,September,2022,676
+Lisbon,March,2023,669
+Lisbon,September,2023,661
+Lisbon,March,2024,670
+Lisbon,September,2024,652
+Lisbon,March,2025,667
+London,September,2021,740
+London,March,2022,726
+London,September,2022,731
+London,March,2023,731
+London,September,2023,744
+London,March,2024,747
+London,September,2024,750
+London,March,2025,762
+Los Angeles,September,2021,712
+Los Angeles,March,2022,713
+Los Angeles,September,2022,722
+Los Angeles,March,2023,719
+Los Angeles,September,2023,734
+Los Angeles,March,2024,737
+Los Angeles,September,2024,739
+Los Angeles,March,2025,745
+Lugano,March,2022,589
+Lugano,September,2022,629
+Lugano,March,2023,668
+Lugano,September,2023,690
+Lugano,March,2024,709
+Lugano,September,2024,713
+Lugano,March,2025,719
+Luxembourg,September,2021,688
+Luxembourg,March,2022,676
+Luxembourg,September,2022,708
+Luxembourg,March,2023,705
+Luxembourg,September,2023,724
+Luxembourg,March,2024,728
+Luxembourg,September,2024,720
+Luxembourg,March,2025,736
+Madrid,September,2021,687
+Madrid,March,2022,690
+Madrid,September,2022,688
+Madrid,March,2023,684
+Madrid,September,2023,689
+Madrid,March,2024,692
+Madrid,September,2024,692
+Madrid,March,2025,699
+Malta,September,2021,557
+Malta,March,2022,557
+Malta,September,2022,624
+Malta,March,2023,630
+Malta,September,2023,663
+Malta,March,2024,674
+Malta,September,2024,669
+Malta,March,2025,684
+Manila,September,2021,547
+Manila,March,2022,546
+Manila,September,2022,584
+Manila,March,2023,583
+Manila,September,2023,614
+Manila,March,2024,631
+Manila,September,2024,616
+Manila,March,2025,649
+Mauritius,September,2021,575
+Mauritius,March,2022,560
+Mauritius,September,2022,595
+Mauritius,March,2023,610
+Mauritius,September,2023,666
+Mauritius,March,2024,683
+Mauritius,September,2024,679
+Mauritius,March,2025,694
+Melbourne,September,2021,680
+Melbourne,March,2022,671
+Melbourne,September,2022,698
+Melbourne,March,2023,696
+Melbourne,September,2023,698
+Melbourne,March,2024,716
+Melbourne,September,2024,707
+Melbourne,March,2025,724
+Mexico City,September,2021,617
+Mexico City,March,2022,620
+Mexico City,September,2022,605
+Mexico City,March,2023,594
+Mexico City,September,2023,595
+Mexico City,March,2024,620
+Mexico City,September,2024,626
+Mexico City,March,2025,637
+Miami,September,2023,713
+Miami,March,2024,706
+Miami,September,2024,703
+Miami,March,2025,726
+Milan,September,2021,656
+Milan,March,2022,661
+Milan,September,2022,680
+Milan,March,2023,674
+Milan,September,2023,692
+Milan,March,2024,689
+Milan,September,2024,688
+Milan,March,2025,698
+Minneapolis/St Paul,March,2023,695
+Minneapolis/St Paul,September,2023,709
+Minneapolis/St Paul,March,2024,718
+Minneapolis/St Paul,September,2024,706
+Minneapolis/St Paul,March,2025,709
+Monaco,September,2021,565
+Monaco,March,2022,567
+Monaco,September,2022,601
+Monaco,March,2023,599
+Monaco,September,2023,641
+Monaco,March,2024,655
+Monaco,September,2024,641
+Monaco,March,2025,669
+Montreal,September,2021,682
+Montreal,March,2022,674
+Montreal,September,2022,696
+Montreal,March,2023,682
+Montreal,September,2023,699
+Montreal,March,2024,714
+Montreal,September,2024,715
+Montreal,March,2025,725
+Moscow,September,2021,638
+Moscow,March,2022,641
+Moscow,September,2022,614
+Moscow,March,2023,605
+Moscow,September,2023,593
+Moscow,March,2024,596
+Moscow,September,2024,590
+Moscow,March,2025,628
+Mumbai,September,2021,627
+Mumbai,March,2022,642
+Mumbai,September,2022,617
+Mumbai,March,2023,631
+Mumbai,September,2023,668
+Mumbai,March,2024,686
+Mumbai,September,2024,685
+Mumbai,March,2025,700
+Munich,September,2021,678
+Munich,March,2022,675
+Munich,September,2022,705
+Munich,March,2023,706
+Munich,September,2023,711
+Munich,March,2024,708
+Munich,September,2024,694
+Munich,March,2025,704
+Nairobi,September,2021,541
+Nairobi,March,2022,545
+Nairobi,September,2022,577
+Nairobi,March,2023,588
+Nairobi,September,2023,629
+Nairobi,March,2024,641
+Nairobi,September,2024,636
+Nairobi,March,2025,652
+Nanjing,September,2021,462
+Nanjing,March,2022,533
+Nanjing,September,2022,604
+Nanjing,March,2023,617
+Nanjing,September,2023,669
+Nanjing,March,2024,681
+Nanjing,September,2024,662
+Nanjing,March,2025,676
+New Delhi,September,2021,625
+New Delhi,March,2022,623
+New Delhi,September,2022,619
+New Delhi,March,2023,627
+New Delhi,September,2023,657
+New Delhi,March,2024,669
+New Delhi,September,2024,671
+New Delhi,March,2025,692
+New York,September,2021,762
+New York,March,2022,759
+New York,September,2022,760
+New York,March,2023,760
+New York,September,2023,763
+New York,March,2024,764
+New York,September,2024,763
+New York,March,2025,769
+Nur-Sultan,September,2021,569
+Nur-Sultan,March,2022,576
+Nur-Sultan,September,2022,621
+Nur-Sultan,March,2023,626
+Osaka,September,2021,655
+Osaka,March,2022,667
+Osaka,September,2022,692
+Osaka,March,2023,686
+Osaka,September,2023,694
+Osaka,March,2024,697
+Osaka,September,2024,695
+Osaka,March,2025,712
+Oslo,September,2021,663
+Oslo,March,2022,662
+Oslo,September,2022,694
+Oslo,March,2023,691
+Oslo,September,2023,695
+Oslo,March,2024,691
+Oslo,September,2024,681
+Oslo,March,2025,693
+Panama,September,2021,532
+Panama,March,2022,518
+Panama,September,2022,569
+Panama,March,2023,572
+Panama,September,2023,602
+Panama,March,2024,608
+Panama,September,2024,614
+Panama,March,2025,633
+Paris,September,2021,705
+Paris,March,2022,706
+Paris,September,2022,719
+Paris,March,2023,710
+Paris,September,2023,725
+Paris,March,2024,731
+Paris,September,2024,724
+Paris,March,2025,735
+Prague,September,2021,611
+Prague,March,2022,602
+Prague,September,2022,626
+Prague,March,2023,624
+Prague,September,2023,654
+Prague,March,2024,658
+Prague,September,2024,646
+Prague,March,2025,642
+Qingdao,September,2021,668
+Qingdao,March,2022,663
+Qingdao,September,2022,693
+Qingdao,March,2023,688
+Qingdao,September,2023,705
+Qingdao,March,2024,713
+Qingdao,September,2024,708
+Qingdao,March,2025,717
+Reykjavik,September,2021,528
+Reykjavik,March,2022,524
+Reykjavik,September,2022,593
+Reykjavik,March,2023,616
+Reykjavik,September,2023,671
+Reykjavik,March,2024,695
+Reykjavik,September,2024,684
+Reykjavik,March,2025,675
+Riga,September,2021,546
+Riga,March,2022,521
+Riga,September,2022,575
+Riga,March,2023,596
+Riga,September,2023,630
+Riga,March,2024,633
+Riga,September,2024,637
+Riga,March,2025,660
+Rio de Janeiro,September,2021,595
+Rio de Janeiro,March,2022,599
+Rio de Janeiro,September,2022,597
+Rio de Janeiro,March,2023,591
+Rio de Janeiro,September,2023,612
+Rio de Janeiro,March,2024,646
+Rio de Janeiro,September,2024,649
+Rio de Janeiro,March,2025,658
+Riyadh,September,2021,538
+Riyadh,March,2022,561
+Riyadh,September,2022,589
+Riyadh,March,2023,603
+Riyadh,September,2023,659
+Riyadh,March,2024,660
+Riyadh,September,2024,676
+Riyadh,March,2025,681
+Rome,September,2021,654
+Rome,March,2022,652
+Rome,September,2022,677
+Rome,March,2023,670
+Rome,September,2023,681
+Rome,March,2024,690
+Rome,September,2024,663
+Rome,March,2025,695
+San Diego,September,2021,588
+San Diego,March,2022,564
+San Diego,September,2022,628
+San Diego,March,2023,685
+San Diego,September,2023,710
+San Diego,March,2024,723
+San Diego,September,2024,718
+San Diego,March,2025,716
+San Francisco,September,2021,714
+San Francisco,March,2022,711
+San Francisco,September,2022,724
+San Francisco,March,2023,721
+San Francisco,September,2023,735
+San Francisco,March,2024,740
+San Francisco,September,2024,742
+San Francisco,March,2025,749
+Santiago,September,2021,561
+Santiago,March,2022,568
+Santiago,September,2022,618
+Santiago,March,2023,615
+Santiago,September,2023,631
+Santiago,March,2024,649
+Santiago,September,2024,643
+Santiago,March,2025,653
+Sao Paulo,September,2021,556
+Sao Paulo,March,2022,588
+Sao Paulo,September,2022,599
+Sao Paulo,March,2023,592
+Sao Paulo,September,2023,608
+Sao Paulo,March,2024,659
+Sao Paulo,September,2024,654
+Sao Paulo,March,2025,674
+Seoul,September,2021,702
+Seoul,March,2022,705
+Seoul,September,2022,718
+Seoul,March,2023,714
+Seoul,September,2023,729
+Seoul,March,2024,735
+Seoul,September,2024,729
+Seoul,March,2025,742
+Shanghai,September,2021,713
+Shanghai,March,2022,714
+Shanghai,September,2022,723
+Shanghai,March,2023,717
+Shanghai,September,2023,733
+Shanghai,March,2024,739
+Shanghai,September,2024,738
+Shanghai,March,2025,744
+Shenzhen,September,2021,699
+Shenzhen,March,2022,707
+Shenzhen,September,2022,720
+Shenzhen,March,2023,712
+Shenzhen,September,2023,728
+Shenzhen,March,2024,734
+Shenzhen,September,2024,732
+Shenzhen,March,2025,743
+Singapore,September,2021,715
+Singapore,March,2022,712
+Singapore,September,2022,726
+Singapore,March,2023,723
+Singapore,September,2023,742
+Singapore,March,2024,742
+Singapore,September,2024,747
+Singapore,March,2025,750
+Sofia,September,2021,558
+Sofia,March,2022,548
+Sofia,September,2022,585
+Sofia,March,2023,600
+Sofia,September,2023,615
+Sofia,March,2024,628
+Sofia,September,2024,618
+Sofia,March,2025,630
+St Petersburg,September,2021,502
+St Petersburg,March,2022,549
+St Petersburg,September,2022,565
+St Petersburg,March,2023,563
+St Petersburg,September,2023,581
+St Petersburg,March,2024,587
+St Petersburg,September,2024,597
+St Petersburg,March,2025,626
+Stockholm,September,2021,685
+Stockholm,March,2022,677
+Stockholm,September,2022,701
+Stockholm,March,2023,693
+Stockholm,September,2023,697
+Stockholm,March,2024,694
+Stockholm,September,2024,673
+Stockholm,March,2025,702
+Stuttgart,September,2021,667
+Stuttgart,March,2022,613
+Stuttgart,September,2022,690
+Stuttgart,March,2023,677
+Stuttgart,September,2023,691
+Stuttgart,March,2024,700
+Stuttgart,September,2024,686
+Stuttgart,March,2025,686
+Sydney,September,2021,686
+Sydney,March,2022,682
+Sydney,September,2022,716
+Sydney,March,2023,709
+Sydney,September,2023,718
+Sydney,March,2024,726
+Sydney,September,2024,711
+Sydney,March,2025,722
+Taipei,September,2021,604
+Taipei,March,2022,605
+Taipei,September,2022,673
+Taipei,March,2023,629
+Taipei,September,2023,667
+Taipei,March,2024,671
+Taipei,September,2024,666
+Taipei,March,2025,682
+Tallinn,September,2021,570
+Tallinn,March,2022,542
+Tallinn,September,2022,594
+Tallinn,March,2023,597
+Tallinn,September,2023,633
+Tallinn,March,2024,663
+Tallinn,September,2024,648
+Tallinn,March,2025,663
+Tehran,September,2021,511
+Tehran,March,2022,500
+Tehran,September,2022,568
+Tehran,March,2023,549
+Tehran,September,2023,591
+Tehran,March,2024,616
+Tehran,September,2024,610
+Tehran,March,2025,648
+Tel Aviv,September,2021,645
+Tel Aviv,March,2022,626
+Tel Aviv,September,2022,675
+Tel Aviv,March,2023,671
+Tel Aviv,September,2023,679
+Tel Aviv,March,2024,696
+Tel Aviv,September,2024,691
+Tel Aviv,March,2025,687
+Tianjin,September,2021,480
+Tianjin,March,2022,541
+Tianjin,September,2022,600
+Tianjin,March,2023,612
+Tianjin,September,2023,665
+Tianjin,March,2024,679
+Tianjin,September,2024,661
+Tianjin,March,2025,670
+Tokyo,September,2021,706
+Tokyo,March,2022,708
+Tokyo,September,2022,713
+Tokyo,March,2023,703
+Tokyo,September,2023,720
+Tokyo,March,2024,725
+Tokyo,September,2024,719
+Tokyo,March,2025,730
+Toronto,September,2021,693
+Toronto,March,2022,683
+Toronto,September,2022,706
+Toronto,March,2023,699
+Toronto,September,2023,707
+Toronto,March,2024,721
+Toronto,September,2024,716
+Toronto,March,2025,729
+Trinidad and Tobago,September,2021,539
+Trinidad and Tobago,March,2022,539
+Trinidad and Tobago,September,2022,567
+Trinidad and Tobago,March,2023,547
+Trinidad and Tobago,September,2023,578
+Trinidad and Tobago,March,2024,609
+Trinidad and Tobago,September,2024,608
+Trinidad and Tobago,March,2025,639
+Vancouver,September,2021,681
+Vancouver,March,2022,668
+Vancouver,September,2022,687
+Vancouver,March,2023,692
+Vancouver,September,2023,700
+Vancouver,March,2024,698
+Vancouver,September,2024,697
+Vancouver,March,2025,721
+Vienna,September,2021,659
+Vienna,March,2022,647
+Vienna,September,2022,678
+Vienna,March,2023,673
+Vienna,September,2023,673
+Vienna,March,2024,672
+Vienna,September,2024,656
+Vienna,March,2025,685
+Vilnius,September,2021,551
+Vilnius,March,2022,522
+Vilnius,September,2022,576
+Vilnius,March,2023,585
+Vilnius,September,2023,620
+Vilnius,March,2024,629
+Vilnius,September,2024,627
+Warsaw,September,2021,624
+Warsaw,March,2022,622
+Warsaw,September,2022,625
+Warsaw,March,2023,622
+Warsaw,September,2023,626
+Warsaw,March,2024,639
+Warsaw,September,2024,640
+Warsaw,March,2025,651
+Washington DC,September,2021,700
+Washington DC,March,2022,702
+Washington DC,September,2022,714
+Washington DC,March,2023,713
+Washington DC,September,2023,732
+Washington DC,March,2024,733
+Washington DC,September,2024,728
+Washington DC,March,2025,739
+Wellington,September,2021,673
+Wellington,March,2022,650
+Wellington,September,2022,682
+Wellington,March,2023,672
+Wellington,September,2023,680
+Wellington,March,2024,703
+Wellington,September,2024,693
+Wellington,March,2025,703
+Wuhan,September,2021,400
+Wuhan,March,2022,448
+Wuhan,March,2023,571
+Wuhan,September,2023,616
+Wuhan,March,2024,653
+Wuhan,September,2024,657
+Wuhan,March,2025,673
+Xi'an,September,2021,451
+Xi'an,March,2022,516
+Xi'an,September,2022,531
+Xi'an,March,2023,586
+Xi'an,September,2023,623
+Xi'an,March,2024,654
+Xi'an,September,2024,645
+Xi'an,March,2025,661
+Zurich,September,2021,690
+Zurich,March,2022,686
+Zurich,September,2022,707
+Zurich,March,2023,704
+Zurich,September,2023,722
+Zurich,March,2024,729
+Zurich,September,2024,722
+Zurich,March,2025,731

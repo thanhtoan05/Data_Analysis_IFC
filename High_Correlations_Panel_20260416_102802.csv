@@ -1,0 +1,5 @@
+Variable_1,Variable_2,Correlation,Abs_Correlation
+pillar_Human Capital,pillar_Infrastructure,0.8885407697961751,0.8885407697961751
+pillar_Business Environment,pillar_Human Capital,0.8125794351431302,0.8125794351431302
+pillar_Business Environment,pillar_Infrastructure,0.7681997496225799,0.7681997496225799
+pillar_Infrastructure,pillar_Fintech,0.752059872651959,0.752059872651959

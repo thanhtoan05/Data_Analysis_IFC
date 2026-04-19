@@ -1,0 +1,12 @@
+import statsmodels
+import scipy
+import linearmodels
+import sklearn
+import missingno
+
+print("OK: all imported successfully")
+print("statsmodels:", statsmodels.__version__)
+print("scipy:", scipy.__version__)
+print("linearmodels:", linearmodels.__version__)
+print("sklearn:", sklearn.__version__)
+print("missingno:", missingno.__version__)

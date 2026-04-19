@@ -1,0 +1,165 @@
+==========================================================================================
+OLS REGRESSION RESULTS - HAC STANDARD ERRORS
+==========================================================================================
+
+Dataset: GFCI Data Analysis
+Export Date: 2026-04-15 10:57:30
+Covariance Type: HAC (Heteroscedasticity and Autocorrelation Consistent)
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             gfci_score   R-squared:                       0.586
+Model:                            OLS   Adj. R-squared:                  0.582
+Method:                 Least Squares   F-statistic:                     2035.
+Date:                Wed, 15 Apr 2026   Prob (F-statistic):               0.00
+Time:                        10:57:30   Log-Likelihood:                -4797.5
+No. Observations:                 948   AIC:                             9617.
+Df Residuals:                     937   BIC:                             9670.
+Df Model:                          10                                         
+Covariance Type:                  HAC                                         
+===================================================================================================================
+                                                      coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------
+const                                               0.0097      0.000     30.400      0.000       0.009       0.010
+corporate_tax_rate                                  0.4838      0.039     12.540      0.000       0.408       0.560
+inflation_annual                                    0.6137      0.128      4.812      0.000       0.363       0.864
+corruption_index                                    0.3663      0.026     13.979      0.000       0.315       0.418
+political_stability                                -0.0096      0.002     -4.830      0.000      -0.013      -0.006
+rule_of_law                                         0.0041      0.002      2.307      0.021       0.001       0.008
+hdi_score                                           0.0074      0.000     23.824      0.000       0.007       0.008
+imd_world_talent_rank                               0.7682      0.066     11.664      0.000       0.639       0.897
+numbeo_quality_of_life_index                        1.1025      0.068     16.283      0.000       0.970       1.235
+numbeo_crime_index                                  0.9503      0.088     10.799      0.000       0.778       1.123
+numbeo_purchasing_power_index                       0.2863      0.058      4.946      0.000       0.173       0.400
+ef_english_proficiency_score                        0.6302      0.044     14.265      0.000       0.544       0.717
+henley_passport_rank                                0.4243      0.081      5.238      0.000       0.265       0.583
+wef_gender_gap_index                                0.0075      0.000     25.749      0.000       0.007       0.008
+nri_score                                           0.5972      0.028     21.067      0.000       0.542       0.653
+wb_lpi_score                                        0.0381      0.001     32.151      0.000       0.036       0.040
+gii_infra_score                                     0.4160      0.026     15.972      0.000       0.365       0.467
+un_egdi_score                                       0.0079      0.000     24.020      0.000       0.007       0.009
+domestic_credit_private_sector_pct_gdp              0.2122      0.053      3.973      0.000       0.107       0.317
+liner_shipping_connectivity_index                  -0.2057      0.087     -2.373      0.018      -0.376      -0.036
+wfe_market_cap_local_currency                   -2.482e-16   3.15e-16     -0.788      0.431   -8.66e-16     3.7e-16
+wfe_value_traded_annual_local_currency           8.405e-16   1.94e-15      0.433      0.665   -2.97e-15    4.65e-15
+wfe_number_of_trades_thousands                   2.593e-09   1.04e-09      2.488      0.013    5.48e-10    4.64e-09
+ggfi_rank                                           0.3907      0.017     22.667      0.000       0.357       0.425
+Foreign Direct Investment Inflows (Score)        -1.03e-05   2.39e-05     -0.431      0.666   -5.72e-05    3.66e-05
+GDP Per Person Employed (Constant 2017 PPP $)   -2.477e-09   6.21e-10     -3.988      0.000    -3.7e-09   -1.26e-09
+Global Innovation Index                          4.925e-08   6.54e-09      7.531      0.000    3.64e-08    6.21e-08
+Consumer Prices                                   2.09e-10   3.89e-10      0.537      0.592   -5.55e-10    9.73e-10
+Legatum Prosperity Index (Rank)                     0.4543      0.087      5.223      0.000       0.284       0.625
+Fintech_Rank                                       -1.1625      0.085    -13.637      0.000      -1.330      -0.995
+Global Green Finance Index_Rank                     0.8969      0.095      9.426      0.000       0.710       1.084
+Agility Emerging Markets Losgistics Index_Score     0.0751      0.003     23.646      0.000       0.069       0.081
+Travel & Tourism Development Index_Score            0.0501      0.002     25.532      0.000       0.046       0.054
+IESE Cities In Motions Index_Rank                   0.2679      0.063      4.259      0.000       0.144       0.391
+Liner Shipping Connectivity Index (Score)        1.559e-07   4.58e-08      3.407      0.001    6.61e-08    2.46e-07
+Smart City Index (Rank)                             0.2670      0.062      4.288      0.000       0.145       0.389
+Foreign Direct Investment Inflows (Score)_fr    -2.492e-17   1.54e-16     -0.162      0.871   -3.27e-16    2.77e-16
+Global Innovation Index_fr                          0.0620      0.098      0.635      0.526      -0.130       0.254
+Global Power City Index                             0.1332      0.011     12.425      0.000       0.112       0.154
+Best Countries_Rank                                 0.2879      0.108      2.662      0.008       0.076       0.500
+OECD Country Risk Classification                    0.0212      0.006      3.549      0.000       0.009       0.033
+Government Effectiveness                         6.831e-09   3.98e-09      1.715      0.087   -9.88e-10    1.46e-08
+World Talent Rankings                               0.5081      0.037     13.682      0.000       0.435       0.581
+World Competitiveness Scoreboard                    0.6393      0.043     15.012      0.000       0.556       0.723
+==============================================================================
+Omnibus:                       88.655   Durbin-Watson:                   1.062
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              140.067
+Skew:                          -0.665   Prob(JB):                     3.84e-31
+Kurtosis:                       4.333   Cond. No.                     3.20e+16
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 1 lags and without small sample correction
+[2] The condition number is large, 3.2e+16. This might indicate that there are
+strong multicollinearity or other numerical problems.
+==========================================================================================
+COEFFICIENTS INTERPRETATION
+==========================================================================================
+
+Key Indicators:
+  • R-squared: 0.5862
+  • Adjusted R-squared: 0.5818
+  • F-statistic: 2034.93
+  • Prob (F-statistic): 0.00e+00
+  • Number of Observations: 948.0
+  • Degrees of Freedom: 10.0
+
+Model Quality Assessment:
+  ✓ Model explains 58.6% of variance in GFCI score
+  ✓ All coefficients are statistically significant (p < 0.05)
+  ✓ HAC SE accounts for heteroscedasticity and autocorrelation
+
+Significant Variables (Top 10):
+
+  1. wb_lpi_score
+     Coefficient: 0.038059
+     Std Error: 0.001184
+     t-statistic: 32.1513
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  2. const
+     Coefficient: 0.009720
+     Std Error: 0.000320
+     t-statistic: 30.4001
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  3. wef_gender_gap_index
+     Coefficient: 0.007488
+     Std Error: 0.000291
+     t-statistic: 25.7495
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  4. Travel & Tourism Development Index_Score
+     Coefficient: 0.050144
+     Std Error: 0.001964
+     t-statistic: 25.5322
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  5. un_egdi_score
+     Coefficient: 0.007884
+     Std Error: 0.000328
+     t-statistic: 24.0199
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  6. hdi_score
+     Coefficient: 0.007442
+     Std Error: 0.000312
+     t-statistic: 23.8236
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  7. Agility Emerging Markets Losgistics Index_Score
+     Coefficient: 0.075077
+     Std Error: 0.003175
+     t-statistic: 23.6461
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  8. ggfi_rank
+     Coefficient: 0.390711
+     Std Error: 0.017237
+     t-statistic: 22.6670
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  9. nri_score
+     Coefficient: 0.597164
+     Std Error: 0.028346
+     t-statistic: 21.0672
+     P-value: 0.0000
+     95% CI: [nan, nan]
+
+  10. numbeo_quality_of_life_index
+     Coefficient: 1.102544
+     Std Error: 0.067712
+     t-statistic: 16.2829
+     P-value: 0.0000
+     95% CI: [nan, nan]
